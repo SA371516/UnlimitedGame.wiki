@@ -7,6 +7,10 @@
 [スマホゲームのＵＩをまとめた](https://qiita.com/baba_s/items/c8d25456c0ee4ef52f94)
 ### スクリプトの改変に使用できそうなもの
 [Delegateとcallbackのまとめサイト](https://tech-lab.sios.jp/archives/15318)
+### Jsonデータの暗号化に参考にしたサイト
+[StreamとStreamReaderのまとめ](https://clown.cube-soft.jp/entry/20090825/1251190635)
+[AES（暗号化アルゴリズム）の解説](https://wa3.i-3-i.info/word15121.html)
+[参考にしたスクリプト](https://qiita.com/tempura/items/a9b63ce8a32def6a69b1)
 ## Unityのスクリプトリファレンス
 * GetInstance
 * GetRootGameObject
